@@ -1,126 +1,163 @@
 <!-- ============================================================
-  README DE PERFIL — GUIA RÁPIDO
-  Tudo que está em [COLCHETES] ou marcado com TODO é placeholder.
-  Procure por "TODO" e "SEU" para encontrar o que falta preencher.
+  README DE PERFIL v2
+  Procure por "TODO" para achar o que ainda falta preencher.
 ============================================================ -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:2b1245,100:5c0f2b&height=190&section=header&text=Arthur Oliveira&fontSize=44&fontColor=e8e0f0&fontAlignY=40&desc=cafe%20%C2%B7%20gatos%20pretos%20%C2%B7%20cybersecurity&descAlignY=62&descSize=16&descColor=b08ac4" width="100%" alt="Banner do perfil"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <i>"Curioso por natureza, sombrio por estética, em construção por escolha." 🖤</i>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,45:2b1245,100:6b1233&height=200&section=header&text=Talia%20Oliveira&fontSize=52&fontColor=e8e0f0&fontAlignY=38&animation=twinkling&desc=%F0%9F%96%A4%20cybersecurity%20%C2%B7%20caf%C3%A9%20%C2%B7%20gatos%20pretos%20%C2%B7%20spooky%20season%20eterna&descAlignY=62&descSize=15&descColor=b08ac4" width="100%" alt="Banner do perfil de Talia Oliveira"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/foco-cybersecurity-5c0f2b?style=for-the-badge&labelColor=0d0d0d" alt="Foco: cybersecurity"/>
-  <img src="https://img.shields.io/badge/tamb%C3%A9m-backend-2b1245?style=for-the-badge&labelColor=0d0d0d" alt="Também: backend"/>
-  <img src="https://img.shields.io/badge/combust%C3%ADvel-caf%C3%A9-3b2a20?style=for-the-badge&labelColor=0d0d0d" alt="Combustível: café"/>
-</p>
+<a href="https://github.com/taliaoliveira25">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=B08AC4&center=true&vCenter=true&width=520&lines=%24+whoami+%E2%86%92+Talia+Oliveira;%24+cat+foco.txt+%E2%86%92+cybersecurity+%F0%9F%94%90;%24+sudo+caf%C3%A9+--forte+%E2%98%95;%24+ls+gatos%2F+%E2%86%92+s%C3%B3+pretos+%F0%9F%90%88%E2%80%8D%E2%AC%9B;%24+uname+-a+%E2%86%92+Linux+%F0%9F%90%A7;%24+echo+%22em+constante+constru%C3%A7%C3%A3o%22+%F0%9F%8C%91" alt="Texto animado: whoami, foco, café e gatos pretos"/>
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/ele%2Fdele-0a0a0f?style=flat-square&labelColor=2b1245&color=0a0a0f" alt="Pronomes: ele/dele"/>
+<img src="https://img.shields.io/badge/Linux-paix%C3%A3o-2b1245?style=flat-square&logo=linux&logoColor=white&labelColor=0a0a0f" alt="Linux: paixão"/>
+<img src="https://img.shields.io/badge/IFRS-Sistemas%20para%20Internet-6b1233?style=flat-square&labelColor=0a0a0f" alt="IFRS: Sistemas para Internet"/>
+<img src="https://img.shields.io/badge/Rio%20Grande%20do%20Sul-BR-2b1245?style=flat-square&labelColor=0a0a0f" alt="Rio Grande do Sul, Brasil"/>
+<img src="https://komarev.com/ghpvc/?username=taliaoliveira25&label=visitas&color=6b1233&style=flat-square&labelColor=0a0a0f" alt="Contador de visitas"/>
+
+</div>
+
+<br/>
 
 ```
-  /\_/\      > whoami
- ( o.o )     um dev em formação, uma pessoa real
-  > ^ <      > cat interesses.txt  # (o gato aprova)
+   /\_/\      ┌──────────────────────────────────────────┐
+  ( o.o )     │ nome        : Talia Oliveira            │
+   > ^ <      │ pronomes    : ele/dele                   │
+  /|   |\     │ de onde     : Rio → Rio Grande do Sul    │
+ (_|   |_)    │ foco        : cybersecurity              │
+              │ sistema     : Linux                      │
+              │ combustível : café                       │
+              │ mascote     : gato preto                 │
+              └──────────────────────────────────────────┘
 ```
 
----
+## 🕯️ Quem sou eu?
 
-## 🕯️ Quem sou eu
+Oi, eu sou **Talia**. Carioca vivendo no Rio Grande do Sul e estudante de **Sistemas para Internet no IFRS**.
 
-Oi, eu sou **Arthur Oliveira**. Sou um homem trans em transição, carioca morando no Rio Grande do Sul, e estudante de **Sistemas para Internet no IFRS**.
+Gosto de tudo que mistura o digital com o sombrio: código, tatuagens, estética gótica e uma xícara de café preto do lado do teclado. E tem o **Linux**: sou apaixonado pelo mundo Linux, por abrir o terminal, entender como o sistema funciona por dentro e ter controle sobre a minha máquina. Pra mim, aprender a programar vai além de escrever código. É resolver problema, testar, errar, documentar e melhorar sempre.
 
-Gosto de coisas que misturam o digital com o sombrio: código, tatuagens, estética gótica e uma xícara de café preto ao lado do teclado. Acredito que aprender a programar vai além de escrever código: é resolver problemas, testar, errar, documentar e melhorar sempre.
+<!-- TODO (opcional): uma frase sua sobre como você enxerga a vida -->
 
-<!-- TODO (opcional): adicione uma frase sua sobre como você enxerga a vida. Ex.: "Acredito que..." -->
+<br/>
 
----
+## 🖤 O que me move?
 
-## 🖤 Interesses pessoais
+<table>
+  <tr>
+    <td align="center" width="16%">☕<br/><b>Café</b><br/><sub>preto, forte,<br/>sem negociação</sub></td>
+    <td align="center" width="16%">🐈‍⬛<br/><b>Gatos pretos</b><br/><sub>meu bicho<br/>favorito</sub></td>
+    <td align="center" width="16%">🎃<br/><b>Halloween</b><br/><sub>o melhor<br/>mês do ano</sub></td>
+    <td align="center" width="16%">🐧<br/><b>Linux</b><br/><sub>terminal, liberdade<br/>e curiosidade</sub></td>
+    <td align="center" width="16%">🌑<br/><b>Dark vibe</b><br/><sub>tech, criação<br/>e um toque gótico</sub></td>
+  </tr>
+</table>
 
-| | |
-|---|---|
-| ☕ **Café** | Combustível oficial de todo commit. |
-| 🐈‍⬛ **Gatos pretos** | Meu animal favorito, sem discussão. |
-| 🎃 **Halloween** | Minha época favorita do ano. |
-| 🌑 **Estética dark** | Tecnologia, criatividade e um toque gótico em tudo. |
+<!-- TODO (opcional): conte uma tattoo favorita, o nome do seu gato, seu café preferido -->
 
----
+<br/>
 
 ## 🔐 Tech journey
 
-Estou em constante aprendizado, construindo minha trajetória e descobrindo até onde posso chegar.
+```diff
++ Cybersecurity   → minha principal paixão
++ Backend         → possibilidade que também me atrai
++ Linux           → paixão, e a base de tudo isso
+- Perfeição       → não é o objetivo; evoluir é
+```
 
-**🛡️ Cybersecurity — minha principal paixão**
-Quero estudar e entender segurança da informação, vulnerabilidades, proteção de sistemas, redes e o funcionamento interno das tecnologias.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛡️ Cybersecurity</h4>
+      Quero entender segurança da informação, vulnerabilidades, proteção de sistemas, redes e o funcionamento interno das tecnologias.
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ Backend</h4>
+      Me atrai pela lógica, pela arquitetura, pela construção de sistemas, APIs e bancos de dados.
+    </td>
+  </tr>
+</table>
 
-**⚙️ Backend — uma possibilidade que também me atrai**
-Me interessa pela lógica, pela arquitetura, pela construção de sistemas, APIs e bancos de dados.
+<br/>
 
-> 🌱 **Status atual:** [TODO: ex. "estudando fundamentos de redes e segurança"]
+### 🌱 Agora
 
----
+```yaml
+estudando:   Analista de Cibersegurança Júnior
+praticando:  TryHackMe, picoCTF
+lendo:       Duna, Redes de Computadores (6ª edição)
+distro:      Linux Mint🐧
+tomando:     café ☕
+```
 
-## 🧰 Tecnologias e ferramentas
+<br/>
 
-> Tudo aqui está **em estudo ou prática**, ainda em evolução. Sem pressa, sem pose. 🌑
+## 🧰 Stack
 
-**Linguagens**
+> Tudo aqui está **em estudo ou prática**, sem pose de especialista. 🌑
 
-<img src="https://skillicons.dev/icons?i=java,javascript,c&theme=dark" alt="Java, JavaScript e C"/>
+<div align="center">
 
-**Web e dados**
+<img src="https://skillicons.dev/icons?i=java,javascript,c,html,css,mongodb,linux,git,maven,quarkus&theme=dark&perline=5" alt="Java, JavaScript, C, HTML, CSS, MongoDB, Linux, Git, Maven e Quarkus"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,mongodb&theme=dark" alt="HTML, CSS e MongoDB"/>
+</div>
 
-**Ferramentas e ambiente**
+<details>
+<summary><b>👀 Ver por categoria</b></summary>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=linux,git,maven,quarkus&theme=dark" alt="Linux, Git, Maven e Quarkus"/>
+| Categoria | Tecnologias |
+|---|---|
+| Linguagens | Java · JavaScript · C |
+| Web e dados | HTML · CSS · MongoDB |
+| Ambiente e ferramentas | Linux · Git · Maven · Quarkus |
+| Segurança | [TODO: só o que for real] |
 
-<!-- TODO: se estiver estudando ferramentas de segurança, adicione aqui APENAS as reais. -->
+</details>
 
----
+<br/>
 
-## 🎯 Objetivos
+## 🎯 Onde quero chegar?
 
-- 🔐 Construir uma carreira em **cybersecurity**.
-- ⚙️ Manter o **backend** como caminho possível e complementar.
-- 📖 Transformar o que aprendo em projetos funcionais e bem documentados.
-- 🤝 Aprender com a comunidade e, quem sabe, contribuir com ela.
+- 🔐 Construir carreira em **cybersecurity**
+- ⚙️ Manter o **backend** como caminho possível
+- 📖 Transformar estudo em projetos funcionais e bem documentados
+- 🤝 Aprender com a comunidade e, quem sabe, contribuir com ela
 
----
+<br/>
 
 ## 📂 Projetos
 
-<!-- TODO: adicione seus repositórios reais, com link e descrição curta. Exemplo de formato:
-
-- 🔗 [nome-do-repo](https://github.com/SEU-USUARIO/nome-do-repo) — o que ele faz e o que você aprendeu.
+<!-- TODO: adicione seus repositórios reais neste formato:
+- 🔗 [nome-do-repo](https://github.com/taliaoliveira25/nome-do-repo) — o que faz e o que você aprendeu
 -->
 
 Em breve, projetos e experimentos dos meus estudos por aqui. 🕸️
 
----
+<br/>
 
-## 🦇 Vamos nos conectar?
+## 🦇 Vamos conversar?
 
-Estou aberto a trocar ideia, aprender com outras pessoas da área e conhecer oportunidades.
+Estou aberto a trocar ideia, aprender com a galera da área e conhecer oportunidades.
 
 <p>
-  <a href="https://www.linkedin.com/in/talia-motta-de-oliveira-911b83245/edit/intro/">
-    <img src="https://img.shields.io/badge/LinkedIn-conectar-5c0f2b?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0d0d" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/talia-motta-de-oliveira-oliveira-911b83245/">
+    <img src="https://img.shields.io/badge/LinkedIn-conectar-6b1233?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0f" alt="LinkedIn"/>
   </a>
   <a href="mailto:talia.motta.oliveira@gmail.com">
-    <img src="https://img.shields.io/badge/Email-contato-2b1245?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d0d" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-contato-2b1245?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0f" alt="Email"/>
   </a>
-  <!-- TODO (opcional): outras redes, no mesmo formato -->
 </p>
 
----
+<div align="center">
 
-<p align="center">
-  <i>"Um commit de cada vez. ☕🐈‍⬛"</i>
-</p>
+<sub><i>"Um commit de cada vez." ☕🐈‍⬛</i></sub>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5c0f2b,50:2b1245,100:0d0d0d&height=100&section=footer" width="100%" alt=""/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6b1233,50:2b1245,100:0a0a0f&height=100&section=footer" width="100%" alt=""/>
+
+</div>
